@@ -1,0 +1,47 @@
+.container-produtos {
+  max-width: 700px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+ul.produtos-lista {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+ul.produtos-lista li {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul.produtos-lista li:last-child {
+  border-bottom: none;
+}
+
+.produto-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.produto-nome {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.produto-categoria {
+  font-size: 14px;
+  color: #555;
+}
